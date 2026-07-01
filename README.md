@@ -4,6 +4,10 @@ This project contains a Go backend and an Android Jetpack Compose client skeleto
 
 The backend evaluates weather observations against user-defined thresholds. The Android client shows how a mobile app would collect preferences and display alert state.
 
+## Project Status
+
+Portfolio prototype. The Go backend, alert evaluator, HTTP API, backend tests, and Android UI skeleton are implemented. Live weather-provider integration and push notifications are documented as next steps.
+
 ## What It Demonstrates
 
 - API design for location-based alert preferences
