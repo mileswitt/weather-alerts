@@ -1,0 +1,5 @@
+.gradle/
+build/
+*.iml
+.env
+backend-go/weather-alerts
